@@ -27,3 +27,21 @@ Making AI accessible to everyone through innovation.
 
 ## 🚀 Quick Start
 
+
+## 🤝 Contributing
+
+We welcome contributions! See our [Contributing Guide](./CONTRIBUTING.md) for details.
+
+## 📱 Connect With Us
+
+- 🐦 Twitter: [@oneinfer](https://twitter.com/oneinfer)
+- 💼 LinkedIn: [OneInfer](https://linkedin.com/company/oneinfer)
+- 🎥 YouTube: [@oneinfer](https://youtube.com/@oneinfer)
+- 📸 Instagram: [@oneinfer](https://instagram.com/oneinfer)
+
+## 🇮🇳 Built in Bangalore
+
+Proudly building the future of AI accessibility from India 🇮🇳
+
+---
+⭐ **Star our repositories** if you find them useful!
